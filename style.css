@@ -1,0 +1,423 @@
+*{
+    margin: 0;
+    font-family: "Roboto", Roboto, "Helvetica", Helvetica, "Arial", Arial, sans-serif, "Hanken Grotesk", Hanken Grotesk;
+    border: border-box;
+    
+}
+
+.navbar{
+
+    height: 100px;
+    background-color: rgb(255, 255, 255);
+    color: rgb(0, 0, 0);
+    display: flex;
+    align-items: center;
+    justify-content: first baseline;
+    
+    
+}
+
+.nav-logo{
+
+    height: 100px;
+    width: 100px;
+}
+.logo{
+
+    margin-top: -10px;
+    background-image: url("BSlogo.png");
+    background-size: cover;
+    height: 100px;
+    width: 150px;
+}
+
+/* .border{
+
+    border: 2px solid transparent;
+    border-radius: 4px;
+} */
+
+/* .border:hover{
+
+    border: 2px solid black;
+} */
+
+/* .nav-store{
+
+    
+    background-image: url("BSTextLogo.png");
+    background-size: cover;
+    height: 100px;
+    width: 130px;
+    background-position: center;
+    padding-left: 60px;
+} */
+
+
+.category-super{
+
+    padding-left: 150px;
+}
+.category-navbar{
+
+    
+    border-radius: 7px;
+    height: 30px;
+    width: 550px;
+    background-color: rgb(230, 230, 230);
+}
+.nav-storecategory{
+
+    
+    text-align: center;
+    font: inherit;
+    font-size: large;
+    display: flex;
+    justify-content: space-evenly;
+}
+
+.nav-men{
+
+    margin-top: -15px;
+    padding: 20px;
+    text-underline-offset: unset;
+}
+
+.nav-men a{
+
+    margin-top: -15px;
+    color: black;
+    text-decoration: none;
+}
+
+.nav-women{
+
+    margin-top: -15px;
+    padding: 20px;
+}
+
+.nav-kids{
+
+    margin-top: -15px;
+    padding: 20px;
+}
+
+.nav-wedding{
+
+    margin-top: -15px;
+    padding: 20px;
+    
+}
+
+.nav-bridal{
+
+    margin-top: -15px;
+    padding: 20px;
+}
+
+.nav-home{
+
+    margin-top: -15px;
+    padding: 20px;
+}
+
+.cnct-navbar-super
+{
+    padding-left: 80px;
+    display: flex;
+    justify-content: space-evenly;
+}
+.cnct-navbar{
+
+    margin-right: -10px;
+    display: flex;
+    align-items: center;
+    border-radius: 7px;
+    height: 30px;
+    width: 350px;
+    background-color: rgb(230, 230, 230);
+
+    
+}
+
+.store-loc{
+    
+    padding-left: 5px;
+}
+
+.aboutus-navbar{
+
+    align-items: center;
+    display: flex;
+}
+
+.aboutus-nav1{
+
+    margin-left: -200px;
+    text-decoration: none;
+    text-underline-offset: unset;
+}
+.getintouch{
+
+    display: flex;
+    align-items: center;
+    margin-left: -100px;
+
+}
+.contact{
+
+    padding: 5px;
+}
+
+.banner{
+
+    border-radius: 80px;
+    height: 50px;
+    background-color: rgb(94, 56, 6);
+    color: white;    
+    
+    
+}
+
+.banner-info{
+    padding-top: 10px;
+    text-align: center;
+    font: italic bold 16px/2;
+    font-size: x-large;
+}
+
+.store-intro{
+
+    height: 500px;
+    background-color: rgb(230, 230, 230);
+}
+
+.aboutus{
+    height: 320px;
+    width: 1000px;
+    padding-top: 70px;
+    margin-left: 120px;
+    display: flex;
+    justify-content: space-evenly;
+    
+    
+}
+.aboutus-left{
+
+    border-radius: 60px;
+    height: 300px;
+    width: 200px;
+    background-color: rgb(17, 32, 75);
+    background-image: url(BankuraStorelogo.png);
+    background-size: 170px;
+    background-repeat: no-repeat;
+    background-position: center;
+    
+}
+
+.aboutus-right{
+
+    margin-left: 50px;
+    border-radius: 60px;
+    height: 300px;
+    width: 700px;
+    background-color: rgb(17, 32, 75);
+    
+}
+
+.separation-bar{
+
+    height: 15px;
+    border: 2px solid rgb(17, 32, 75);
+    width: 100%;
+    background-color: rgb(94, 56, 6);
+    
+
+}
+
+.store-men{
+
+    height: 500px;
+    background-color: rgb(230, 230, 230);
+}
+
+.men{
+    height: 320px;
+    width: 1000px;
+    padding-top: 70px;
+    margin-left: 120px;
+    display: flex;
+    justify-content: space-evenly;
+}
+.men-left{
+
+    border-radius: 60px;
+    height: 300px;
+    width: 200px;
+    background-color: rgb(17, 32, 75);
+    /* background-image: url(men.jpg);
+    background-size: 200px;
+    background-repeat: no-repeat;
+    background-position: center; */
+}
+
+.men-right{
+
+    margin-left: 50px;
+    border-radius: 60px;
+    height: 300px;
+    width: 700px;
+    background-color: rgb(17, 32, 75);
+}
+
+.video-container{
+    height: 300px;
+    width: 200px;
+    position: relative;
+}
+.video-container video {
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    object-fit: cover;
+    border: 10px solid rgb(17, 32, 75);
+    /* z-index: 0; */
+  }
+
+.store-women{
+
+    height: 500px;
+    background-color: rgb(230, 230, 230);
+}
+
+.women{
+    height: 320px;
+    width: 1000px;
+    padding-top: 70px;
+    margin-left: 120px;
+    display: flex;
+    justify-content: space-evenly;
+}
+.women-left{
+
+    border-radius: 60px;
+    height: 300px;
+    width: 200px;
+    background-color: rgb(17, 32, 75);
+    background-image: url(women.jpg);
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+.women-right{
+
+    margin-left: 50px;
+    border-radius: 60px;
+    height: 300px;
+    width: 700px;
+    background-color: rgb(17, 32, 75);
+}
+
+
+.store-kids{
+
+    height: 500px;
+    background-color: rgb(230, 230, 230);
+}
+
+.kids{
+    height: 320px;
+    width: 1000px;
+    padding-top: 70px;
+    margin-left: 120px;
+    display: flex;
+    justify-content: space-evenly;
+}
+.kids-left{
+
+    border-radius: 60px;
+    height: 300px;
+    width: 200px;
+    background-color: rgb(17, 32, 75);
+    background-image: url(kids.jpg);
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+.kids-right{
+
+    margin-left: 50px;
+    border-radius: 60px;
+    height: 300px;
+    width: 700px;
+    background-color: rgb(17, 32, 75);
+}
+
+.store-wedding{
+
+    height: 500px;
+    background-color: rgb(230, 230, 230);
+}
+
+.wedding{
+    height: 320px;
+    width: 1000px;
+    padding-top: 70px;
+    margin-left: 120px;
+    display: flex;
+    justify-content: space-evenly;
+}
+.wedding-left{
+
+    border-radius: 60px;
+    height: 300px;
+    width: 200px;
+    background-color: rgb(17, 32, 75);
+    background-image: url(wedding.jpg);
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+
+.wedding-right{
+
+    margin-left: 50px;
+    border-radius: 60px;
+    height: 300px;
+    width: 700px;
+    background-color: rgb(17, 32, 75);
+}
+
+.store-bridal{
+
+    height: 500px;
+    background-color: rgb(230, 230, 230);
+}
+
+.bridal{
+    height: 320px;
+    width: 1000px;
+    padding-top: 70px;
+    margin-left: 120px;
+    display: flex;
+    justify-content: space-evenly;
+}
+.bridal-left{
+
+    border-radius: 60px;
+    height: 300px;
+    width: 200px;
+    background-color: rgb(17, 32, 75);
+}
+
+.bridal-right{
+
+    margin-left: 50px;
+    border-radius: 60px;
+    height: 300px;
+    width: 700px;
+    background-color: rgb(17, 32, 75);
+}

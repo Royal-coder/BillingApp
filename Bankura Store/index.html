@@ -6,6 +6,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="style.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg==" crossorigin="anonymous" referrerpolicy="no-referrer" />"
+    <link href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css" rel="stylesheet">
     <script src="myscript.js"></script>
 </head>
 <body>
@@ -61,7 +62,7 @@
 </div> 
     <div class="banner">
         <div class="banner-info">
-            <!-- <marquee direction="down" scrollamount="2" onmouseover="this.stop();" onmouseout="this.start();"> -->
+            <!-- <marquee direction="slide-left" scrollamount="6" onmouseover="this.stop();" onmouseout="this.start();"> -->
                 <p class="banner-msg">We are getting ready for biggest sale of the year. Upto 30% off on all the products. T&C applied</p>   
             <!-- </marquee> -->
             
@@ -79,7 +80,7 @@
 </div>
 
 <div class="about-store-container" id="shopintro">
-    <div class="about-store-subcontainer" >
+    <div class="about-store-subcontainer" data-aos="fade-right" data-aos-duration="2000">
         <h2 class="aboutus-heading">About Bankura Store</h2>
         <p class="aboutus-content1">Bankura Store is a one stop shop for all your fashion needs. We are a team of fashion enthusiasts who are dedicated to bring the best of fashion to you. </p>
         <p class="aboutus-content2">We have a wide range of products for Men, Women, Kids, Wedding, and Bridal. Our mission is to provide high-quality products at affordable prices. Visit our store to experience the best in fashion. </p>
@@ -87,7 +88,7 @@
     </div>
 </div>
 
-<div class="category-container">
+<div class="category-container" data-aos="fade-up" data-aos-duration="1000">
     <div class="category-sub-container">
         <div class="men category-img">
             <img class="categoryimg" src="men_category.webp">
@@ -121,16 +122,22 @@
             <img class="brandimg" src="brand4.jpg">
         </div>
         <div class="item5 brand">
-            <img class="brandimg" src="brand1.jpg">
+            <img class="brandimg" src="brand5.jpg">
         </div>
         <div class="item6 brand">
-            <img class="brandimg" src="brand2.jpg">
+            <img class="brandimg" src="brand1.jpg">
         </div>
         <div class="item7 brand">
-            <img class="brandimg" src="brand3.jpg">
+            <img class="brandimg" src="brand2.jpg">
         </div>
         <div class="item8 brand">
+            <img class="brandimg" src="brand3.jpg">
+        </div>
+        <div class="item9 brand">
             <img class="brandimg" src="brand4.jpg">
+        </div>
+        <div class="item10 brand">
+            <img class="brandimg" src="brand5.jpg">
         </div>
         
         
@@ -161,5 +168,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" height="52" width="52" class="cur-po scroll11Img"><path fill="none" d="M0 0h24v24H0z"></path><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm0 12-4-4h8l-4 4z"></path>
 </svg>
     
+<script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+  <script>
+    AOS.init();
+  </script>
 </body>
 </html>
